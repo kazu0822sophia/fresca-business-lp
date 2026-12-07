@@ -241,6 +241,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       flex-shrink: 0;
     }
 
+    .lang-en {
+      display: inline-flex; align-items: center; gap: 5px; white-space: nowrap;
+      font-size: 0.78rem; font-weight: 700; color: var(--accent-dark);
+      border: 1.5px solid var(--accent-dark); border-radius: 999px; padding: 6px 12px;
+    }
+    .lang-en:hover { background: var(--accent-dark); color: #fff; }
+    @media (max-width: 600px) { .site-logo span { display: none; } .lang-en { font-size: 0.72rem; padding: 5px 10px; } .header-actions { gap: 8px; } }
+
     .header-tel {
       font-size: 0.82rem;
       color: var(--text-mid);
@@ -2104,6 +2112,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       }
     }
   </style>
+<link rel="alternate" hreflang="en" href="https://business.fresca-tokyo.com/en/">
+<link rel="alternate" hreflang="ja" href="https://business.fresca-tokyo.com/">
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -2130,6 +2140,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </nav>
 
       <div class="header-actions">
+        <a href="en/" class="lang-en" hreflang="en" lang="en" data-cta="lang_en_header">🌐 For Tourists</a>
         <div class="header-tel">
           <div style="font-size:0.7rem;color:var(--text-soft);margin-bottom:2px;">完全予約制</div>
           <strong>080-3458-8646</strong>
@@ -2155,6 +2166,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <a href="#access" class="mobile-nav-link">アクセス</a>
       </nav>
       <div class="mobile-actions">
+        <a href="en/" class="btn" style="background:#fff;color:var(--accent-dark);border:1.5px solid var(--accent-dark)" hreflang="en" lang="en" data-cta="lang_en_mobile">🌐 For Tourists (English)</a>
         <a href="https://beauty.hotpepper.jp/CSP/kr/reserve/?storeId=H000797678&amp;couponId=CP00000012318049&amp;add=0" target="_blank" rel="noopener" class="btn btn-accent">📅 初回¥6,900の空き状況を見る</a>
         <a href="https://page.line.me/164shfiw?oat_content=url&openQrModal=true" target="_blank" rel="noopener" class="btn btn-line">LINEで質問する</a>
       </div>
