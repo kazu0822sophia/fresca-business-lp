@@ -2,14 +2,13 @@
 title: 明大前でマッサージ・整体・ストレッチ、どれを選ぶ？違いと選び方
 slug: meidaimae-massage-seitai-stretch
 description: 明大前でマッサージを探している方へ。マッサージ・整体・ストレッチ・鍼灸はそれぞれ何が違うのか、どんなときに向いているのかを、明大前のふれすかTOKYOがわかりやすく整理しました。
-date: 2027-01-05
-updated: 2027-01-05
+date: 2026-12-10
+updated: 2026-12-10
 cover: choose-cover.webp
 cover_alt: 施術者が座った姿勢の方の体を支えながらストレッチしている様子
 category: 選び方
 keyword: 明大前 マッサージ
 related: meidaimae-katakori, weekend-reset
-draft: true
 ---
 「明大前 マッサージ」で検索すると、マッサージ店だけでなく、整体院やストレッチ専門店、鍼灸院も一緒に出てきます。どれも体のケアのお店ですが、何が違うのかは意外とわかりにくいものです。
 
