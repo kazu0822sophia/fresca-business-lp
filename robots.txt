@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://business.fresca-tokyo.com/sitemap.xml
