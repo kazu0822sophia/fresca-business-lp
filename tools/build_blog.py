@@ -7,6 +7,7 @@ cover, cover_alt, category, keyword, related）を書き、本文は簡単なMar
 使える書き方: ## 見出し / ### 小見出し / 段落 / - 箇条書き / 1. 番号付き /
 **太字** / [文字](URL) / ![代替テキスト](画像) / | 表 | / :::cta（予約の枠）
 """
+import shutil, sys
 import html, json, re, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -272,7 +273,15 @@ def build_index(posts):
 
 
 def main():
-    posts = [parse(f) for f in sorted(SRC.glob("*.md"))]
+    # draft: true の記事は、--preview のときだけ作る（本番のビルドでは作らず、残っていれば消す）
+    preview = "--preview" in sys.argv
+    posts = []
+    for f in sorted(SRC.glob("*.md")):
+        p = parse(f)
+        if str(p.get("draft", "")).lower() == "true" and not preview:
+            shutil.rmtree(OUT / p["slug"], ignore_errors=True)
+            continue
+        posts.append(p)
     posts.sort(key=lambda p: p["date"], reverse=True)
     by_slug = {p["slug"]: p for p in posts}
     for p in posts:
@@ -285,6 +294,9 @@ def main():
     for u, lm in urls:
         xml.append(f"  <url><loc>{u}</loc>" + (f"<lastmod>{lm}</lastmod>" if lm else "") + "</url>")
     xml.append("</urlset>")
+    if preview:
+        print(f"built {len(posts)} posts (preview: drafts included, sitemap not written)")
+        return
     (ROOT / "sitemap.xml").write_text("\n".join(xml) + "\n", encoding="utf-8")
     print(f"built {len(posts)} posts")
 
