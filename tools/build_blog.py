@@ -48,7 +48,7 @@ def inline(s):
 CTA_HTML = f"""<aside class="cta-box">
   <p class="cta-name">ふれすかTOKYO <span>明大前駅 徒歩5分／代田橋駅 徒歩9分</span></p>
   <p class="cta-price">初回限定 <strong>60分 4,900円</strong>／<strong>90分 6,900円</strong><small>（税込・カウンセリング約15分込み）</small></p>
-  <p class="cta-info">営業時間 10:00〜21:00（日曜定休）／完全予約制・完全個室・着替えあり</p>
+  <p class="cta-info">営業時間 毎日10:00〜22:00／完全予約制・完全個室・着替えあり</p>
   <div class="cta-buttons">
     <a class="btn btn-accent" href="{html.escape(HPB)}" target="_blank" rel="noopener">ホットペッパーで予約（初回クーポン）</a>
     <a class="btn btn-line" href="{html.escape(LINE)}" target="_blank" rel="noopener">LINEで相談する</a>
@@ -142,7 +142,7 @@ FOOTER = f"""<footer class="bf">
   <div class="bf-inner">
     <p class="bf-logo">ふれすかTOKYO</p>
     <p>東京都世田谷区松原1-46-6／明大前駅 徒歩5分・代田橋駅 徒歩9分</p>
-    <p>営業時間 10:00〜21:00（日曜定休）・完全予約制</p>
+    <p>営業時間 毎日10:00〜22:00・完全予約制</p>
     <p class="bf-links"><a href="/">トップ</a><a href="/blog/">コラム一覧</a><a href="/#access">アクセス</a></p>
     <p class="bf-copy">&copy; 2026 ふれすかTOKYO</p>
   </div>
