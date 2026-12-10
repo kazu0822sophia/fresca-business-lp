@@ -242,7 +242,7 @@ def build_index(posts):
   <meta charset="UTF-8">
   {HEAD_COMMON}
   <title>コラム｜明大前のストレッチ整体・鍼灸 ふれすかTOKYO</title>
-  <meta name="description" content="明大前のストレッチ整体・鍼灸サロン ふれすかTOKYOのコラム。デスクワークの肩や腰の疲れ、整体・鍼灸の選び方、明大前・代田橋・下北沢の街の話題を、国家資格者のサロンからお届けします。">
+  <meta name="description" content="明大前のストレッチ整体・鍼灸サロン ふれすかTOKYOのコラム。デスクワークの肩や腰の疲れ、整体・鍼灸の選び方、明大前・代田橋・下北沢の街の話題を、国家資格者が在籍するサロンからお届けします。">
   <link rel="canonical" href="{SITE}/blog/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="コラム｜ふれすかTOKYO">
