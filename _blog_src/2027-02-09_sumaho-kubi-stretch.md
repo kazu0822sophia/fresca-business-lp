@@ -2,14 +2,14 @@
 title: スマホを見る時間が長い人の、首まわりの3分ストレッチ
 slug: sumaho-kubi-stretch
 description: スマホを見る時間が長い方へ。椅子に座ったまま約3分で行う、首・肩まわりのストレッチをご紹介します。無理なく動かすための注意点や、スマホを見る姿勢の見直し方も、明大前のふれすかTOKYOがまとめました。
-date: 2027-02-09
-updated: 2027-02-09
+date: 2026-12-10
+updated: 2026-12-10
 cover: sumaho-cover.webp
 cover_alt: 電車の中でうつむいてスマートフォンを見ている男性の横顔
 category: セルフケア
 keyword: スマホ首 ストレッチ
 related: kenkoukotsu-hagashi, meidaimae-katakori
-draft: true
+draft: false
 ---
 通勤電車や昼休み、寝る前など、スマホを見ていると、いつの間にか時間がたっていることはありませんか。
 

@@ -2,14 +2,14 @@
 title: 明大前で女性オーナーの整体サロン｜国家資格者が在籍する完全個室
 slug: meidaimae-seitai-josei
 description: 明大前で、女性の施術者がいる整体をお探しの方へ。ふれすかTOKYOは、国家資格を持つ女性オーナーが営む、完全予約制・完全個室のサロンです。担当者の選び方、着替え、当日の流れ、初回料金をご案内します。
-date: 2027-01-19
-updated: 2027-01-19
+date: 2026-12-10
+updated: 2026-12-10
 cover: josei-cover.webp
 cover_alt: 女性の施術者が、座った姿勢の方の腕を支えながらストレッチしている様子
 category: サロンのこと
 keyword: 明大前 整体 女性
 related: meidaimae-massage-seitai-stretch, meidaimae-katakori
-draft: true
+draft: false
 ---
 整体やストレッチに興味はあっても、「男性の施術者だと緊張する」「ほかのお客様の目が気になる」と、予約をためらうことはありませんか。
 

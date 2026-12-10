@@ -2,14 +2,14 @@
 title: 「肩甲骨はがし」ってどんなもの？ストレッチ整体でできること
 slug: kenkoukotsu-hagashi
 description: 肩甲骨はがしとは、肩甲骨のまわりに働きかける施術やストレッチの通称です。明大前のふれすかTOKYOが、施術中の動かし方や自宅でできる肩の運動、気をつけたいことをご紹介します。
-date: 2027-02-02
-updated: 2027-02-02
+date: 2026-12-10
+updated: 2026-12-10
 cover: kenkoukotsu-desk.webp
 cover_alt: デスクに座ったまま肩を後ろに引いている女性の後ろ姿
 category: ストレッチ
 keyword: 肩甲骨はがし 明大前
 related: meidaimae-katakori, sumaho-kubi-stretch
-draft: true
+draft: false
 ---
 「肩甲骨はがし」という名前を見て、「骨をはがすの？」「痛くないの？」と気になったことはありませんか。
 

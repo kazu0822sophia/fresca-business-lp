@@ -2,14 +2,14 @@
 title: 明大前の整体の料金の目安と、初回で確かめたいこと
 slug: meidaimae-seitai-ryokin
 description: 明大前のふれすかTOKYOの料金をご案内します。初回は60分4,900円・90分6,900円（税込・カウンセリング込み）。2回目以降の料金、回数券の金額と有効期限、支払い方法、キャンセル規定もまとめました。
-date: 2027-01-26
-updated: 2027-01-26
+date: 2026-12-10
+updated: 2026-12-10
 cover: ryokin-cover.webp
 cover_alt: 財布とスマートフォン、ペンが並んだテーブル
 category: 選び方
 keyword: 明大前 整体 料金
 related: meidaimae-massage-seitai-stretch, meidaimae-seitai-josei
-draft: true
+draft: false
 ---
 整体を探していると、お店によって料金がかなり違うことに気づきます。「安いところと高いところは何が違うの？」「初回は安くても、2回目から高くなるのでは？」と、気になる方も多いのではないでしょうか。
 
