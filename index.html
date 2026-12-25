@@ -2244,6 +2244,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     /* 番号は飾りではなく目次として静かに */
     .why-number, .flow-step-num { font-family: var(--font-serif); font-weight: 400; color: var(--accent); letter-spacing: .1em; }
 
+    /* 番号は見出しの真上に左揃えで置く（右上の透かし配置をやめる） */
+    .why-number { position: static; display: block; font-size: 1.1rem; letter-spacing: .12em; margin-bottom: 10px; }
+    .why-number::after { content: ''; display: block; width: 28px; height: 1px; background: var(--accent); margin-top: 10px; }
+
     /* 1色運用：お悩みカードの緑・紫の色分けをやめる */
     .concern-card, .concern-card--accent, .concern-card--green { background: var(--white); border: 1px solid var(--border); }
     .concern-card-panel { background: var(--gray-light) !important; }
@@ -2280,7 +2284,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .col-track { display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-left: 0; padding-bottom: 8px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
     .col-track::-webkit-scrollbar { display: none; }
     .col-card { flex: 0 0 min(300px, 78%); scroll-snap-align: start; display: flex; flex-direction: column; gap: 8px; text-decoration: none; color: var(--text); background: var(--white); border: 1px solid var(--border); border-radius: 2px; padding-bottom: 18px; }
-    .col-card img { width: 100%; aspect-ratio: 3/2; object-fit: cover; display: block; }
+    .col-card img { width: 100%; height: auto; aspect-ratio: 3/2; object-fit: cover; display: block; }
     .col-cat { font-size: .74rem; color: var(--accent-dark); padding: 6px 16px 0; letter-spacing: .06em; }
     .col-title { font-family: var(--font-serif); font-weight: 700; font-size: .98rem; line-height: 1.6; padding: 0 16px; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
     .col-card:hover .col-title { color: var(--accent-dark); text-decoration: underline; }
