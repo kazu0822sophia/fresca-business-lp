@@ -1680,6 +1680,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       }
     }
 
+    .team{margin-top:72px}
+    .team-title{font-family:var(--font-serif);font-size:1.2rem;color:var(--text);margin-bottom:24px;text-align:center}
+    .team-list{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;max-width:720px;margin:0 auto}
+    .team-card{background:var(--white);border:1px solid var(--border);border-radius:12px;padding:20px}
+    .team-card img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center top;border-radius:8px;display:block;margin-bottom:14px}
+    .team-name{font-weight:700;color:var(--accent-dark);font-size:1.05rem}
+    .team-en{font-size:.72rem;color:var(--text-soft);letter-spacing:.08em;margin-left:8px}
+    .team-role{font-size:.82rem;font-weight:500;color:var(--text);margin:4px 0 10px}
+    .team-card p{font-size:.85rem;color:var(--text-mid);line-height:1.8;margin-top:8px}
+    .team-card p b{color:var(--accent-dark)}
+    @media (max-width: 640px){.team-list{grid-template-columns:minmax(0,1fr)}.team-card img{aspect-ratio:1/1}}
+
     /* =============================================
        Testimonials Section
     ============================================= */
@@ -2729,6 +2741,26 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <span class="profile-cert">あん摩マッサージ指圧師（国家資格）</span>
           </div>
         </div>
+      </div>
+
+      <div class="team">
+        <h3 class="team-title">スタッフ紹介</h3>
+        <ul class="team-list">
+          <li class="team-card">
+            <img src="assets/staff-mariko.jpg" alt="スタッフ・まりこのプロフィール写真" width="1200" height="1500" loading="lazy" decoding="async">
+            <div><span class="team-name">まりこ</span><span class="team-en">MARIKO</span></div>
+            <div class="team-role">整体師／ストレッチトレーナー</div>
+            <p><b>得意な技術</b>　姿勢矯正、肩こりストレッチ</p>
+            <p>ピラティスインストラクターの経験を活かし、お一人おひとりのお悩みに寄り添った施術を心がけています。「なんとなく身体が重い」など小さなお悩みもお気軽にどうぞ。</p>
+          </li>
+          <li class="team-card">
+            <img src="assets/staff-midori.jpg" alt="スタッフ・みどりのプロフィール写真" width="1200" height="1500" loading="lazy" decoding="async">
+            <div><span class="team-name">みどり</span><span class="team-en">MIDORI</span></div>
+            <div class="team-role">整体師／ストレッチトレーナー</div>
+            <p><b>経歴</b>　新体操やフィットネスの経験を経て、ピラティスインストラクター兼ストレッチトレーナー。</p>
+            <p>オーダーメイドの施術で、お一人おひとりのお悩みに沿った施術を心がけています。ご希望があれば、お家でできるストレッチもお伝えします。</p>
+          </li>
+        </ul>
       </div>
     </div>
   </section>
