@@ -290,9 +290,12 @@ def main():
     # sitemap
     urls = [(f"{SITE}/", None), (f"{SITE}/en/", None), (f"{SITE}/blog/", posts[0].get("updated", posts[0]["date"]))]
     urls += [(f"{SITE}/blog/{p['slug']}/", p.get("updated", p["date"])) for p in posts]
-    xml = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    xml = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
+    alt = (f'<xhtml:link rel="alternate" hreflang="ja" href="{SITE}/"/>'
+           f'<xhtml:link rel="alternate" hreflang="en" href="{SITE}/en/"/>'
+           f'<xhtml:link rel="alternate" hreflang="x-default" href="{SITE}/en/"/>')
     for u, lm in urls:
-        xml.append(f"  <url><loc>{u}</loc>" + (f"<lastmod>{lm}</lastmod>" if lm else "") + "</url>")
+        xml.append(f"  <url><loc>{u}</loc>" + (f"<lastmod>{lm}</lastmod>" if lm else "") + (alt if u in (f"{SITE}/", f"{SITE}/en/") else "") + "</url>")
     xml.append("</urlset>")
     if preview:
         print(f"built {len(posts)} posts (preview: drafts included, sitemap not written)")
